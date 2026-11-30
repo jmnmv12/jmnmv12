@@ -42,4 +42,18 @@ Senior Backend Engineer based in Porto, Portugal 🇵🇹, with 6+ years buildin
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="Google Cloud" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" title="Supabase"
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" title="Supabase" alt="Supabase" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
+
+---
+
+### 📈 My Stats :
+
+<div>
+<a href="https://git.io/streak-stats">
+  <img style="padding:10px 10px 10px 10px" height=200 align="center" src="https://github-readme-streak-stats.herokuapp.com?user=jmnmv12&exclude_days=Sun%2CSat" />
+</a>
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img style="padding:10px 10px 10px 10px" height=200 align="center" src="https://github-stats-buri1v4rj-jmnmv12.vercel.app/api?username=jmnmv12&show_icons=true&show=reviews" />
+</a>
+</div>
